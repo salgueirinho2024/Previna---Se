@@ -125,7 +125,7 @@ const searchItems = [
   ["Previna-se EPI", "https://epi.previna-se.site", "entregas fichas treinamento epi"],
   ["Lumar Fire", "https://lumarfire.previna-se.site", "incêndio extintor"],
   ["Previna-se Gestão", "https://gestao.previna-se.site/", "consultorias sst segurança trabalho"],
-  ["Previna-se Atestados", "sistema-de-controle-de-atestados.html", "sma afastamento histórico médico"],
+  ["Previna-se Atestados", "https://atestados.previna-se.site/", "sma afastamento histórico médico"],
   ["Vídeo de apresentação", "#video-demonstracao", "telas vídeo epi lumar fire"],
   ["Simulador de EPI", "#simulador", "demo painel ficha dashboard"],
   ["Cenário antes e depois", "#estudo", "comparação caso"],
