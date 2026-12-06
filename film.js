@@ -19,14 +19,14 @@ const scenes = [
     category: "Gestão de extintores",
     description: "Gestão de equipamentos de combate a incêndio.",
     image: "extintores.webp",
-    action: ["Acessar Lumar Fire", "https://lumar-fire.vercel.app"],
+    action: ["Acessar Lumar Fire", "https://lumarfire.previna-se.site"],
   },
   {
     name: "Previna-se Gestão",
     category: "Consultorias de SST",
     description: "Plataforma de gestão para consultorias em Segurança do Trabalho.",
     background: "radial-gradient(ellipse at 78% 48%, #3c746a, #183e39 38%, #0a1414 72%)",
-    action: ["Acessar Previna-se Gestão", "https://previna-segestao.vercel.app"],
+    action: ["Acessar Previna-se Gestão", "https://gestao.previna-se.site/"],
   },
 ];
 

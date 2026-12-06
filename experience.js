@@ -123,8 +123,8 @@ const searchDialog = element("search-dialog");
 const chatDialog = element("chat-dialog");
 const searchItems = [
   ["Previna-se EPI", "https://epi.previna-se.site", "entregas fichas treinamento epi"],
-  ["Lumar Fire", "https://lumar-fire.vercel.app", "incêndio extintor"],
-  ["Previna-se Gestão", "https://previna-segestao.vercel.app", "consultorias sst segurança trabalho"],
+  ["Lumar Fire", "https://lumarfire.previna-se.site", "incêndio extintor"],
+  ["Previna-se Gestão", "https://gestao.previna-se.site/", "consultorias sst segurança trabalho"],
   ["Vídeo de apresentação", "#video-demonstracao", "telas vídeo epi lumar fire"],
   ["Simulador de EPI", "#simulador", "demo painel ficha dashboard"],
   ["Cenário antes e depois", "#estudo", "comparação caso"],
