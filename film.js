@@ -28,6 +28,13 @@ const scenes = [
     background: "radial-gradient(ellipse at 78% 48%, #3c746a, #183e39 38%, #0a1414 72%)",
     action: ["Acessar Previna-se Gestão", "https://gestao.previna-se.site/"],
   },
+  {
+    name: "Previna-se Atestados",
+    category: "Gestão de afastamentos",
+    description: "Registre atestados, acompanhe afastamentos e consulte históricos e relatórios por período.",
+    background: "radial-gradient(ellipse at 76% 52%, #2b704d, #15372c 40%, #0b1411 76%)",
+    action: ["Conhecer Previna-se Atestados", "sistema-de-controle-de-atestados.html"],
+  },
 ];
 
 const film = document.querySelector(".film");

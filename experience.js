@@ -58,7 +58,7 @@ if (!reducedMotion.matches && window.matchMedia("(pointer: fine)").matches) {
   }
   const terminal = element("terminal-output");
   if (terminal.getClientRects().length) {
-    const text = "$ previna listar\nEPI · Lumar Fire · Gestão";
+    const text = "$ previna listar\nEPI · Lumar Fire · Gestão · Atestados";
     let cursor = 0;
     const type = () => {
       terminal.textContent = text.slice(0, ++cursor);
@@ -125,6 +125,7 @@ const searchItems = [
   ["Previna-se EPI", "https://epi.previna-se.site", "entregas fichas treinamento epi"],
   ["Lumar Fire", "https://lumarfire.previna-se.site", "incêndio extintor"],
   ["Previna-se Gestão", "https://gestao.previna-se.site/", "consultorias sst segurança trabalho"],
+  ["Previna-se Atestados", "sistema-de-controle-de-atestados.html", "sma afastamento histórico médico"],
   ["Vídeo de apresentação", "#video-demonstracao", "telas vídeo epi lumar fire"],
   ["Simulador de EPI", "#simulador", "demo painel ficha dashboard"],
   ["Cenário antes e depois", "#estudo", "comparação caso"],
@@ -265,10 +266,13 @@ element("chat-form").addEventListener("submit", (event) => {
   event.preventDefault();
   const question = normalize(String(new FormData(event.target).get("pergunta")));
   chatProduct = undefined;
-  let answer = "Para detalhes comerciais, use o pedido de demonstração. Posso explicar o Previna-se EPI, o Lumar Fire ou o Previna-se Gestão.";
+  let answer = "Para detalhes comerciais, use o pedido de demonstração. Posso explicar o Previna-se EPI, o Lumar Fire, o Previna-se Gestão ou o Previna-se Atestados.";
   if (/lumar|fire|incendio|extintor/.test(question)) {
     chatProduct = "Lumar Fire";
     answer = "O Lumar Fire é o sistema de gestão de equipamentos de combate a incêndio.";
+  } else if (/atestado|atestados|afastamento|afastamentos|\bsma\b/.test(question)) {
+    chatProduct = "Previna-se Atestados";
+    answer = "O Previna-se Atestados reúne registros de atestados, histórico por colaborador e relatórios de afastamentos.";
   } else if (/consultoria|consultorias|gestao/.test(question)) {
     chatProduct = "Previna-se Gestão";
     answer = "O Previna-se Gestão é voltado a consultorias em Segurança do Trabalho.";
@@ -276,7 +280,7 @@ element("chat-form").addEventListener("submit", (event) => {
     chatProduct = "Previna-se EPI";
     answer = "O Previna-se EPI reúne estoque, histórico de entregas, fichas assinadas e treinamentos por turma.";
   } else if (/sistemas|produtos|plataformas/.test(question)) {
-    answer = "O portfólio inclui Previna-se EPI, Lumar Fire e Previna-se Gestão.";
+    answer = "O portfólio inclui Previna-se EPI, Lumar Fire, Previna-se Gestão e Previna-se Atestados.";
   }
   element("chat-answer").textContent = answer;
 });
@@ -286,3 +290,7 @@ element("chat-lead").addEventListener("click", () => {
   if (chatProduct) lead.elements.namedItem("assunto").value = chatProduct;
   lead.scrollIntoView({ behavior: reducedMotion.matches ? "auto" : "smooth", block: "center" });
 });
+
+if (new URLSearchParams(window.location.search).get("produto") === "atestados") {
+  lead.elements.namedItem("assunto").value = "Previna-se Atestados";
+}

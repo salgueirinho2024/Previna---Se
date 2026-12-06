@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0a0a0f">
-<meta name="description" content="Conheça os sistemas da Previna-se para controle de EPI, gestão de extintores e consultorias em Segurança do Trabalho.">
+<meta name="description" content="Conheça os sistemas da Previna-se para controle de EPI, gestão de extintores, atestados e consultorias em Segurança do Trabalho.">
 <link rel="canonical" href="https://previna-se.site/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Previna-se">
-<meta property="og:title" content="Previna-se | Sistemas de EPI, extintores e consultorias SST">
-<meta property="og:description" content="Conheça os sistemas da Previna-se para controle de EPI, gestão de extintores e consultorias em Segurança do Trabalho.">
+<meta property="og:title" content="Previna-se | Sistemas de EPI, extintores, atestados e SST">
+<meta property="og:description" content="Conheça os sistemas da Previna-se para controle de EPI, gestão de extintores, atestados e consultorias em Segurança do Trabalho.">
 <meta property="og:url" content="https://previna-se.site/">
 <meta property="og:image" content="https://previna-se.site/previna-se-social.jpg">
 <meta property="og:image:width" content="1200">
@@ -21,7 +21,7 @@
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="experience.css">
 <link rel="preload" as="image" href="hero.webp">
-<title>Previna-se | Sistemas de EPI, extintores e consultorias SST</title>
+<title>Previna-se | Sistemas de EPI, extintores, atestados e SST</title>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://previna-se.site/#previna-se", "name": "Previna-se", "url": "https://previna-se.site/", "logo": "https://previna-se.site/logo.png", "sameAs": ["https://www.instagram.com/previnasest/"]}, {"@type": "WebSite", "url": "https://previna-se.site/", "name": "Previna-se", "inLanguage": "pt-BR", "publisher": {"@id": "https://previna-se.site/#previna-se"}}]}</script>
 </head>
 <body>
@@ -43,7 +43,7 @@
 <div class="actions"><a class="button light" id="scene-action" href="#indice-projetos">Explorar projetos</a><a class="button outline" id="scene-secondary" href="#contato">Fale com a gente</a></div>
 </div>
 <div class="terminal" aria-hidden="true"><div><i></i><i></i><i></i><span>previna-se / projetos</span></div><pre id="terminal-output">$ previna listar
-EPI · Lumar Fire · Gestão</pre></div>
+EPI · Lumar Fire · Gestão · Atestados</pre></div>
 </div>
 <div class="film-footer">
 <span id="scene-position">Apresentação</span>
@@ -57,6 +57,7 @@ EPI · Lumar Fire · Gestão</pre></div>
 <button type="button" data-scene="1">Previna-se EPI</button>
 <button type="button" data-scene="2">Lumar Fire</button>
 <button type="button" data-scene="3">Previna-se Gestão</button>
+<button type="button" data-scene="4">Previna-se Atestados</button>
 </div>
 </div>
 </div>
@@ -68,16 +69,17 @@ EPI · Lumar Fire · Gestão</pre></div>
 <form id="simulate-form"><label>Colaborador<select name="pessoa"><option>Colaborador A</option><option>Colaborador B</option></select></label><label>Equipamento<select name="epi"><option>Óculos de proteção</option><option>Protetor auditivo</option><option>Luva de proteção</option></select></label><button class="button light">Gerar ficha</button></form>
 <p id="receipt" role="status">Selecione um colaborador e um equipamento.</p></div><div class="laptop-base" aria-hidden="true"></div></article>
 <article class="glass reveal"><h3>Painel da simulação</h3><p><strong class="metric" id="delivery-count">0</strong> fichas geradas na demonstração</p><div class="chart" id="demo-chart" aria-label="Entregas simuladas por equipamento"><button type="button" data-chart="Óculos de proteção" aria-pressed="true"><span style="--level:0%"></span>Óculos</button><button type="button" data-chart="Protetor auditivo" aria-pressed="false"><span style="--level:0%"></span>Protetor</button><button type="button" data-chart="Luva de proteção" aria-pressed="false"><span style="--level:0%"></span>Luva</button></div><p id="chart-label" role="status">Óculos de proteção: 0</p></article>
-<article class="glass reveal"><h3><strong class="metric" data-count="3">3</strong> sistemas disponíveis</h3><p>Previna-se EPI, Lumar Fire e Previna-se Gestão.</p><a class="text-link" href="#filtro-projetos">Ver os sistemas</a></article>
+<article class="glass reveal"><h3><strong class="metric" data-count="4">4</strong> sistemas no portfólio</h3><p>Previna-se EPI, Lumar Fire, Previna-se Gestão e Previna-se Atestados.</p><a class="text-link" href="#filtro-projetos">Ver os sistemas</a></article>
 </div>
 </div></section>
 <section class="tech-projects" id="filtro-projetos"><div class="wrap">
 <h2 class="reveal">Explore por área.</h2>
-<div class="filters" aria-label="Filtrar sistemas"><button type="button" data-filter="todos" aria-pressed="true">Todos</button><button type="button" data-filter="epi" aria-pressed="false">EPIs</button><button type="button" data-filter="incendio" aria-pressed="false">Incêndio</button><button type="button" data-filter="consultoria" aria-pressed="false">Consultorias</button></div>
+<div class="filters" aria-label="Filtrar sistemas"><button type="button" data-filter="todos" aria-pressed="true">Todos</button><button type="button" data-filter="epi" aria-pressed="false">EPIs</button><button type="button" data-filter="incendio" aria-pressed="false">Incêndio</button><button type="button" data-filter="consultoria" aria-pressed="false">Consultorias</button><button type="button" data-filter="atestados" aria-pressed="false">Atestados</button></div>
 <div class="project-cards">
 <a class="glass" data-area="epi" href="sistema-de-epi.html"><h3>Previna-se EPI</h3><p>Entregas, fichas assinadas e treinamentos.</p></a>
 <a class="glass" data-area="incendio" href="sistema-de-controle-de-extintores.html"><h3>Lumar Fire</h3><p>Gestão de equipamentos de combate a incêndio.</p></a>
 <a class="glass" data-area="consultoria" href="sistema-para-consultorias-de-sst.html"><h3>Previna-se Gestão</h3><p>Gestão para consultorias em Segurança do Trabalho.</p></a>
+<a class="glass" data-area="atestados" href="sistema-de-controle-de-atestados.html"><h3>Previna-se Atestados</h3><p>Cadastro, histórico e relatórios de afastamentos.</p></a>
 </div></div></section>
 <section class="product" id="video-demonstracao"><div class="wrap">
 <div class="section-head"><div><span class="eyebrow">Telas dos sistemas</span><h2>Veja por dentro.</h2></div><p>Veja como registrar uma entrega, abrir a ficha de EPI e localizar extintores em uma planta no Lumar Fire.</p></div>
@@ -114,7 +116,7 @@ EPI · Lumar Fire · Gestão</pre></div>
 <section class="contact" id="contato"><div class="wrap contact-inner"><div><span class="eyebrow">Contato</span><h2>O que você precisa<br>resolver?</h2></div><div><p>Conte sobre o seu processo ou peça uma demonstração de um dos nossos sistemas.</p><div class="actions"><a class="button dark" href="#pedido" id="demo-link">Pedir demonstração</a><a class="button dark" href="https://www.instagram.com/previnasest/">Fale com @previnasest</a><a class="button dark" id="whatsapp-link" hidden>Falar no WhatsApp</a><a class="button dark" id="cal-link" hidden>Agendar no calendário</a><a class="button dark" id="email-link" hidden>Enviar e-mail</a></div>
 <form id="pedido" class="lead-form">
 <p id="step-status">Etapa 1 de 3</p><p class="contact-note">Seus dados entram no resumo do pedido. Você escolhe quando enviar.</p>
-<fieldset><legend>Qual problema você quer resolver?</legend><label>Assunto<select name="assunto"><option>Previna-se EPI</option><option>Lumar Fire</option><option>Previna-se Gestão</option><option>Novo projeto</option></select></label><label>Descreva sua necessidade<textarea name="problema" required rows="2"></textarea></label></fieldset>
+<fieldset><legend>Qual problema você quer resolver?</legend><label>Assunto<select name="assunto"><option>Previna-se EPI</option><option>Lumar Fire</option><option>Previna-se Gestão</option><option>Previna-se Atestados</option><option>Novo projeto</option></select></label><label>Descreva sua necessidade<textarea name="problema" required rows="2"></textarea></label></fieldset>
 <fieldset hidden disabled><legend>Qual é o porte da operação?</legend><label>Tamanho da equipe<select name="porte"><option>1 a 20 pessoas</option><option>21 a 100 pessoas</option><option>Mais de 100 pessoas</option></select></label></fieldset>
 <fieldset hidden disabled><legend>Como podemos chamar você?</legend><label>Seu nome<input name="nome" required autocomplete="name"></label><label>E-mail profissional (opcional)<input name="email" type="email" autocomplete="email"></label></fieldset>
 <div class="actions"><button type="button" id="lead-back" class="button dark" hidden>Voltar</button><button class="button dark" id="lead-next">Continuar</button></div>
